@@ -58,7 +58,7 @@ Network traffic analysis to identify anomalies, suspicious patterns, and potenti
 
 Linux log analysis using `journalctl` to identify suspicious activities.
 
-### [AWS – Multi-Region Infrastructure](https://github.com/AngeelggzZ/AWS-Multi-Region-Infrastructure)
+### [AWS – Multi-Region Infrastructure](https://github.com/AngeelggzZ/-AWS-Multi-Region-Infrastructure-)
 
 Multi-region AWS infrastructure across Northern Virginia and Ohio using VPC, EC2, subnets, security groups, and RDS MySQL cross-region read replication.
 
